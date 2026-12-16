@@ -227,7 +227,15 @@ Every repository below is an active open-source project, **ranked strictly by Gi
 
 ---
 
-### 19. [qpdfview](https://github.com/bendikro/qpdfview) [![GitHub_Stars](https://img.shields.io/github/stars/bendikro/qpdfview?style=social&color=white)](https://github.com/bendikro/qpdfview/stargazers)
+### 19. [ng2-pdfjs-viewer](https://github.com/intbot/ng2-pdfjs-viewer) [![GitHub_Stars](https://img.shields.io/github/stars/intbot/ng2-pdfjs-viewer?style=social&color=white)](https://github.com/intbot/ng2-pdfjs-viewer/stargazers)
+- **Primary Focus**: Angular PDF Viewer Component
+- **License**: Apache-2.0 | **Stack**: TypeScript, Angular, PDF.js
+- **Overview**: An Angular component that embeds Mozilla's PDF.js 6 viewer and controls it through inputs and events, covering annotations, form filling, search, printing, theming and read-aloud. Supports Angular 16 to 22.
+- **Best For**: Angular applications that want the full PDF.js viewer UI in a single component.
+
+---
+
+### 20. [qpdfview](https://github.com/bendikro/qpdfview) [![GitHub_Stars](https://img.shields.io/github/stars/bendikro/qpdfview?style=social&color=white)](https://github.com/bendikro/qpdfview/stargazers)
 - **Primary Focus**: Tabbed Lightweight Document Viewer
 - **License**: GPL-2.0 | **Stack**: C++, Qt, Poppler
 - **Overview**: A no-nonsense Qt-based tabbed document reader. Remembers per-file scroll positions and zoom levels, offers SyncTeX support, presentation modes, and multi-page layouts with minimal resource consumption.
